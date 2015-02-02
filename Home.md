@@ -16,3 +16,9 @@
 
 ### 3. Program Structure
 ![Mr. Mappy Class Diagram](https://github.com/captainwhale52/Mr.Mappy/blob/master/mr.mappy/mr_mappy_diagram.jpg)
+
+### 4. Useful Reference
+1. [http://backbonejs.org/](http://backbonejs.org/) - Ajax communication between client and server performed through backbone.js structure.
+2. [http://wiki.openstreetmap.org/wiki/Tile_servers](http://wiki.openstreetmap.org/wiki/Tile_servers) - I use OpenStreepMap, and there are several tile maps that you can use. To change tile map, find the tile map server from the link and change **'tileMapAddress'** value in **[DIR]/core/json/setting.json** file.
+3. [https://github.com/makinacorpus/Leaflet.TextPath](https://github.com/makinacorpus/Leaflet.TextPath) - I use TextPath plug-in for leaflet to render arrow path for showing donation flows.
+4. [http://leafletjs.com/](http://leafletjs.com/) - Leaflet (version 0.7.3) (I used version 0.7.3 even though version 0.8-dev is more stable in mobile environment since TextPath plug-in only works in 0.7.3 for now. So think carefully if you decided to change the version of leaflet.)
