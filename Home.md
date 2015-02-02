@@ -4,7 +4,7 @@
 1. master branch is for Typescript project. Visual Studio project file is uploaded together. To use Typescript version, install Visual Studio 2013 (Community version is possible), and install Typescript through [http://www.typescriptlang.org/](http://www.typescriptlang.org/). Also you might want to install Web Essentials through [http://vswebessentials.com/](http://vswebessentials.com/).
 2. JavaScript branch is for pure JavaScript project. It's same branch as master branch, I just take out Typescript files, and import JavaScript files separately in index.html file. You can edit JavaScript files in any text editor.
 
-### 2. Setup
+### 2. Basic Setup
 1. Download or clone either (master branch / JavaScript branch). You can see [DIR]/mr.mappy/ folder which has 'index.html' file and other folders, such as 'content', 'core', 'favicons', etc. This is your root folder of application.
 2. Go to [DIR]/mr.mappy/core/php/ folder, and open 'database.php' file with text editor, or Visual Studio. There are four variables; '$host', '$username', '$password', '$db_name'. Usually php server blocks cross domain, you may not need to change '$host' variable. However, you need to change other variables into the server information that you have. For **'$db_name'**, you can put the database name that you already have, or put a new one. Database creation code will generate automatically if there is no database in your server.
 3. Upload [DIR]/mr.mappy/ folders into your server.
