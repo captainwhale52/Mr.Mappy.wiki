@@ -13,6 +13,3 @@
 6. After you setup database, enter **[HOST]/mr.mappy** in your browser address box, and check the map and data will be shown correctly.
 7. make sure change the permission of **[HOST]/mr.mappy/content/picture** folder into **777**, unless the picture file will not be uploaded.
 8. Basic setup is done. However, I seriously recommend you to **delete** '_createdatabase.php', '_dropdatabase.php', and '_mappy.sql' under [HOST]/mr.mappy/core/php/ folder. Since those files can manipulate server data easily, it's better idea to remove from your server.
-
-### 3. File Structure
-1. **[Dir]/core/js/controller/app.js** - 
